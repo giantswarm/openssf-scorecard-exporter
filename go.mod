@@ -5,8 +5,8 @@ go 1.26.7
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/google/go-github/v93 v93.0.0
-	github.com/onsi/ginkgo/v2 v2.40.0
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	github.com/prometheus/client_golang v1.25.0
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
